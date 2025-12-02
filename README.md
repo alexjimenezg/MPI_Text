@@ -318,8 +318,8 @@ mpiexec -n 6 .\MPI_version.exe
 
 ## 👤 Autor
 
-[Tu Nombre]  
-Curso: Cómputo Paralelo y en la Nube  
+Luis Alejandro Jimenez Guerrero 
+Curso: Cómputo Paralelo y en la Nube ITAM
 Fecha: Diciembre 2025
 
 ## 📄 Licencia
