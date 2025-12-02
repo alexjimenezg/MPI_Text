@@ -1,0 +1,3 @@
+﻿"Fecha","Iteraciones","Procesos_MPI","Tiempo_Serial_Promedio","Tiempo_Serial_Min","Tiempo_Serial_Max","Tiempo_Paralelo_Promedio","Tiempo_Paralelo_Min","Tiempo_Paralelo_Max","SpeedUp","Eficiencia_Porcentaje"
+"2025-12-02 08:02:28","100","6","0.430008","0.401599","0.517238","0.259086","0.222376","0.398265","1.6597","27.66"
+"2025-12-02 08:16:09","100","6","0.450077","0.399777","0.650536","0.26868","0.222593","0.386334","1.6751","27.92"
